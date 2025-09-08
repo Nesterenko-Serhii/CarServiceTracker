@@ -1,0 +1,6 @@
+@CarServiceTracker_HostAddress = http://localhost:5207
+
+GET {{CarServiceTracker_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
